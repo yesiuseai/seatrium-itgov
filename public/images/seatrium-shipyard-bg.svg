@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Seatrium Batam Yard shipyard background">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#0A1122"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0C2233"/>
+      <stop offset="1" stop-color="#0A1122"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.72" cy="0.18" r="0.65">
+      <stop offset="0" stop-color="#0284C7" stop-opacity="0.28"/>
+      <stop offset="0.55" stop-color="#0284C7" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#0284C7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#0284C7" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="crane" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12314A"/>
+      <stop offset="1" stop-color="#0B1B2B"/>
+    </linearGradient>
+    <linearGradient id="hull" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0E2233"/>
+      <stop offset="1" stop-color="#081420"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#sky)"/>
+  <rect width="1440" height="900" fill="url(#glow)"/>
+  <rect width="1440" height="900" fill="url(#grid)"/>
+
+  <g fill="none" stroke="#0284C7" stroke-opacity="0.35" stroke-width="1">
+    <circle cx="120" cy="120" r="3" fill="#0284C7" stroke="none" fill-opacity="0.5"/>
+    <circle cx="1320" cy="180" r="4" fill="#0284C7" stroke="none" fill-opacity="0.5"/>
+    <circle cx="1180" cy="120" r="2.5" fill="#0284C7" stroke="none" fill-opacity="0.4"/>
+    <circle cx="420" cy="90" r="2.5" fill="#0284C7" stroke="none" fill-opacity="0.35"/>
+    <path d="M120 120h-60M1320 180h-60M1180 120h60M420 90h-60" stroke-opacity="0.25"/>
+  </g>
+
+  <rect y="620" width="1440" height="280" fill="url(#sea)"/>
+  <g stroke="#0284C7" stroke-opacity="0.16" stroke-width="1">
+    <path d="M0 648h1440M0 690h1440M0 744h1440M0 812h1440"/>
+    <path d="M120 636h120M520 660h160M860 636h140M1240 672h120"/>
+  </g>
+
+  <g fill="#0B1B2B" stroke="#0284C7" stroke-opacity="0.4" stroke-width="1.25">
+    <rect x="40" y="520" width="230" height="100" rx="4"/>
+    <path d="M70 520v-40h60v40M150 520v-28h44v28" fill="none"/>
+    <rect x="180" y="470" width="90" height="50" fill="#0E2233"/>
+  </g>
+
+  <g fill="none" stroke="#0284C7" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-opacity="0.6">
+      <path d="M240 600l38-260h-18"/>
+      <path d="M560 600l-36-260h18"/>
+      <path d="M200 330h400"/>
+      <path d="M196 348h408"/>
+      <path d="M196 330v18h408v-18"/>
+    </g>
+    <g stroke-opacity="0.38">
+      <path d="M258 470l44 80M302 470l-44 80M246 410l46 70M312 410l-46 70"/>
+      <path d="M490 470l-44 80M534 470l44 80M498 410l-46 70M556 410l46 70"/>
+      <path d="M228 330l20-70h44l20 70M520 330l-20-70h-44l-20 70" opacity="0.55"/>
+    </g>
+    <g stroke-opacity="0.75">
+      <path d="M370 260v70"/>
+      <path d="M350 330l20-10 20 10" stroke-width="1"/>
+      <path d="M370 340v34"/>
+      <path d="M352 374h36l-6 18h-24z"/>
+    </g>
+  </g>
+
+  <g fill="url(#hull)" stroke="#0284C7" stroke-opacity="0.5" stroke-width="1.25">
+    <path d="M300 560h420l40 30v34h-560v-34z"/>
+    <path d="M640 560l70-30h120l-24 30h-126z" fill="#0E2233"/>
+    <path d="M720 520h120l10 40h-130z" fill="#0E2233"/>
+    <path d="M760 500h40v20h-40z" fill="#0E2233"/>
+    <path d="M330 560h180v-40h-180z" opacity="0.85"/>
+    <path d="M330 520h60v-24h-60z" opacity="0.7"/>
+  </g>
+  <g stroke="#0284C7" stroke-opacity="0.35" stroke-width="1" fill="none">
+    <path d="M300 560h560M300 594h560M300 560v34M860 560v34"/>
+    <path d="M360 528h120M360 544h120"/>
+  </g>
+
+  <g fill="none" stroke="#0284C7" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-opacity="0.6">
+      <path d="M1040 620v-190M1140 620v-190M1040 430h100M1040 430l50 90 50-90M1020 430h-30M1160 430h30"/>
+      <path d="M1020 430h-40M1160 430h40"/>
+    </g>
+    <g stroke-opacity="0.4">
+      <path d="M1064 560l-24 60M1116 560l24 60M1064 500l-22 50M1116 500l22 50"/>
+      <path d="M1040 470l50-40M1090 470l-50-40" opacity="0.5"/>
+    </g>
+    <g stroke-opacity="0.7">
+      <path d="M1040 430h100v-26h-100z"/>
+      <path d="M1050 404h80v-16h-80z"/>
+      <path d="M1080 388v-30h20v-8"/>
+      <path d="M1110 380h70"/>
+      <path d="M1180 380v14" stroke-width="1"/>
+      <path d="M1172 380h16l-8 14z"/>
+    </g>
+  </g>
+
+  <g fill="#081420" stroke="#0284C7" stroke-opacity="0.32" stroke-width="1">
+    <path d="M1240 620l90 0 50 60-230 0z" opacity="0.9"/>
+    <rect x="1260" y="560" width="60" height="60" opacity="0.85"/>
+    <path d="M1270 560h40v-24h-40z" opacity="0.6"/>
+  </g>
+
+  <g stroke="#0284C7" stroke-opacity="0.22" stroke-width="1" fill="none">
+    <path d="M0 620h1440" stroke-opacity="0.5"/>
+    <path d="M60 700l120-20M720 780l160-28M1100 720l120-16"/>
+  </g>
+</svg>
